@@ -349,6 +349,10 @@ This project is licensed under the MIT License.
 ---
 
 
-**Built with Python, PyTorch and PyTorch Geometric by Our Team with ❤️**
+**Built with Python, PyTorch and PyTorch Geometric by:
+1.Divya Kumari	23104108026
+2.Gulshan Kumar	23104108009
+3.Pallav	          22104108012
+4.Sanjana	          23104108905**
 
 *Exploring the intersection of Graph Neural Networks, Digital Circuit Design and Machine Learning.*
