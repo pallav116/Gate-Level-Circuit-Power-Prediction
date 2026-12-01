@@ -362,4 +362,5 @@ Built with **Python, PyTorch, and PyTorch Geometric**.
 ## Project Guide
 
 **Dr. Abhinav Kumar**
+
 *Exploring the intersection of Graph Neural Networks, Digital Circuit Design and Machine Learning.*
