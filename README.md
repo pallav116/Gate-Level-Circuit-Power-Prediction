@@ -347,12 +347,19 @@ The purpose of this benchmark is to isolate and demonstrate the potential value 
 This project is licensed under the MIT License.
 
 ---
+## Team Members
 
 
-**Built with Python, PyTorch and PyTorch Geometric by:
-1.Divya Kumari	23104108026
-2.Gulshan Kumar	23104108009
-3.Pallav	          22104108012
-4.Sanjana	          23104108905**
+1. **Divya Kumari** – `23104108026`
+2. **Gulshan Kumar** – `23104108009`
+3. **Pallav** – `22104108012`
+4. **Sanjana** – `23104108905`
 
+## Technologies Used
+
+Built with **Python, PyTorch, and PyTorch Geometric**.
+
+## Project Guide
+
+**Dr. Abhinav Kumar**
 *Exploring the intersection of Graph Neural Networks, Digital Circuit Design and Machine Learning.*
